@@ -1,0 +1,1 @@
+Some brief information regarding **Actions** used for example by `Scheduler`.

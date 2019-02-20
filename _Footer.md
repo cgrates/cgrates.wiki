@@ -1,1 +1,0 @@
-Custom footer added as sample from wiki webpage.

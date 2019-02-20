@@ -1,1 +1,1 @@
-Custom sidebar sample
+Custom sidebar sample2

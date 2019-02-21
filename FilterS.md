@@ -1,4 +1,4 @@
-# FilterS 
+# Overview 
 
 **FilterS** are code blocks applied to generic events (hashmaps) in order to allow/deny further processing.
 

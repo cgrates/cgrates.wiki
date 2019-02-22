@@ -4,7 +4,11 @@ Welcome to **CGRateS**!
 
 **CGRateS** is a versatile real-time enterprise billing engine. 
 
-It can either work as _Online Charging System_ ([OCS](https://en.wikipedia.org/wiki/Online_charging_system)) or _Offline Charging System_. Given it's real-time requirements it is very fast in processing events, in usual cases reaching thousands of events processed simultaneously/per-second. Being a modular and non-intrusive software, it should be easily plug-able into existing infrastructure with a minimum of changes. On the other hand if one would like to run it in the cloud there should be no issues since each of the components is a micro-service and hence cloud-ready.
+It can either work as _Online Charging System_ ([OCS](https://en.wikipedia.org/wiki/Online_charging_system)) or _Offline Charging System_. Given it's real-time requirements it is very fast in processing events, in usual cases reaching thousands of events processed simultaneously/per-second. 
+
+Being a modular and non-intrusive software, it should be easily plug-able into existing infrastructure with a minimum of changes. 
+
+On the other hand if one would like to run it in the cloud there should be no issues since each of the components is a micro-service and hence cloud-ready.
 
 It is written in [Go](https://golang.org/) and the complete sources are published under [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html), with no private/closed source add-ons. 
 

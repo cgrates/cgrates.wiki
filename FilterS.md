@@ -49,7 +49,7 @@ A Filter profile can be activated on specific interval, if multiple filters are 
 * _Values_: a list of values which the _FieldName_ can have. Between the _Values_ there is a logical _OR_ applied.
 
 
-## Inline Filter 
+## InlineFilter 
 
 In order to facilitate quick filter definition (without the need of separate _FilterProfile_), one can define filters directly as _FilterIDs_ following the special format.
 
@@ -62,7 +62,7 @@ Example::
 
 # Subsystem profiles selection based on FilterS
 
-When a subsystem will process an event it will need to find fast enough (close to real-time and most preferably with constant speed) all the profiles having filters matching the event. For low number of profiles (tens of) we can go through all available profiles and check their filters but as soon as the number of profiles is growing, processing time will exponentially grow also. As an example, the [Attributes](AttributeS) need to deal with 20 mil+ profiles for a number portability implementation.
+When a subsystem will process an event it will need to find fast enough (close to real-time and most preferably with constant speed) all the profiles having filters matching the event. For low number of profiles (tens of) we can go through all available profiles and check their filters but as soon as the number of profiles is growing, processing time will exponentially grow also. As an example, the [AttributeS](AttributeS) need to deal with 20 mil+ profiles for a number portability implementation.
 
 In order to guarantee constant processing time - **O(1)** - **CGRateS** will use internally a profile selection mechanism based on indexed filters which can be enabled within *.json* configuration file via *indexed_selects*. When *indexed_selects* is disabled, the indexes will not be used at all and profiles will be checked one by one. On  the other hand, if *indexed_selects* is enabled, each FilterProfile needs to have at least one *\*string* or *\*prefix* type in order to be visible to the indexes (otherwise being completely ignored).
 

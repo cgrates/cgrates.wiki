@@ -1,1 +1,1 @@
-Join [CGRateS on Google group](https://groups.google.com/forum/#!forum/cgrates)
+Still got questions? Join [CGRateS on Google group](https://groups.google.com/forum/#!forum/cgrates)

@@ -6,6 +6,6 @@ Welcome to **CGRateS**!
 
 It is written in [Go](https://golang.org/) and the complete sources are published under [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html), with no private/closed source add-ons. 
 
-The software it is well supported by both community over community channels ([CGRateS Google group](https://groups.google.com/forum/#!forum/cgrates) and [IRC](http://webchat.freenode.net/?randomnick=1&channels=%23cgrates)) as well as commercially by [ITsysCOM](mailto:support@itsyscom.com)
+The software it is well supported by both community over community channels ([CGRateS Google group](https://groups.google.com/forum/#!forum/cgrates) and [IRC](http://webchat.freenode.net/?randomnick=1&channels=%23cgrates)) as well as commercially by [ITsysCOM GmbH](mailto:support@itsyscom.com)
 
 

@@ -1,0 +1,1 @@
+Join [CGRateS on Google group](https://groups.google.com/forum/#!forum/cgrates)

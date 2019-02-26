@@ -34,3 +34,27 @@ Some of the existing features built in would be:
 * Resource allocation controller
 * Built-in High-Availability and Dynamic-Partitioning  support
 
+# Remote Management
+
+Since **CGRateS** is made of standalone subsystems, each of those will expose a number of **RPC interfaces** to the outside world. These can be used to interact from outside, ie. wrapped inside a web portal for management. At the time of this writing, there is no ready-to-use official web interface since this will have too be too generic to be included into a real-world product. An alternative to web interface would be the **cgr-console**, a *shell tool* incorporating management commands with help and auto-completion functionality.
+
+All of the [CGRateS RPC Methods](https://godoc.org/github.com/cgrates/cgrates/apier) can be accessed over any of the **RPC Interfaces**
+
+### JSON-RPC over socket
+
+Standard RPC method, with libraries implemented in most of the popular development languages, [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC) is the most recommended way to interact with **CGRateS** from an outside software.
+
+### JSON-RPC over HTTP
+
+This is another popular way to reach CGRateS due to easy of implementation and testing. One can use a tool such as [Postman](https://www.getpostman.com/) to start sending RPC commands to CGRateS.
+
+### JSON-RPC over Websockets
+
+If a two way connection is required, websockets is another alternative for *RPC*.
+
+### GOB over socket
+
+This alternative interface is particular to [Go](https://golang.org/) development language hence not that popular, however faster than the *JSON* one. It can be used between **CGRateS** components to obtain slightly better *RPC* performance.
+
+
+  

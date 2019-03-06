@@ -41,7 +41,7 @@ Following metrics are implemented:
 * _*tcd_: total call duration. Uses *Usage* out of *Event*.
 * _*acc_: average call cost. Uses *Cost* field out of *Event*.
 * _*tcc_: total call cost. Uses *Cost* field out of *Event*.
-* _*pdd_: [post dial delay.](https://www.voip-info.org/pdd/). Uses *PDD* field in the event.
+* _*pdd_: [post dial delay](https://www.voip-info.org/pdd/). Uses *PDD* field in the event.
 * _*ddc_: distinct destination count will keep the number of unique destinations found in _Events_. Relias on *Destination* field in the *Event*
 * _*sum_: generic metric to calculate mathematical sum for a specific field in the *Events*. Format: <_*sum#FieldName_>.
 * _*average_: generic metric to calculate the mathematical average of a specific field in the *Events*. Format: <_*average#FieldName_>.

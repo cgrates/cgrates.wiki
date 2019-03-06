@@ -2,7 +2,7 @@
 
 **StatS** is a standalone subsystem part of the **CGRateS** infrastructure, designed to aggregate and calculate statistical metrics for the generic *Events* (hashmaps) it receives. 
 
-Both receiving of *Events* as well as *Metrics* displaying is performed via a complete set of [RPC](#remote-management) **APIs**.
+Both receiving of *Events* as well as *Metrics* displaying is performed via a complete set of [RPC](Home#remote-management) **APIs**.
 
 Since it's real-time nature, **StatS** are designed towards high throughput being able to process thousands of *Events* per second. This is doable since each *StatQueue* is a very light object, held in memory and eventually backed up in *DataDB*.
 

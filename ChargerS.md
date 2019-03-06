@@ -2,7 +2,7 @@
 
 **ChargerS** is a **CGRateS** subsystem designed to produce billing runs via *DerivedCharging* mechanism. 
 
-It works as standalone component of **CGRateS**, accessible via [RPC](#remote-management) via a rich set of *APIs*. As input **ChargerS** is capable of receiving generic events (hashmaps) with dynamic types for fields.
+It works as standalone component of **CGRateS**, accessible via [RPC](Home#remote-management) via a rich set of *APIs*. As input **ChargerS** is capable of receiving generic events (hashmaps) with dynamic types for fields.
 
 **ChargerS** is an **important** part of the charging process within **CGRateS** since with no *ChargingProfile* matching, there will be no billing run performed.
 

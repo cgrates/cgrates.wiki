@@ -1,6 +1,6 @@
 # Overview
 
-**AttributeS** is a standalone subsystem within **CGRateS** and it is the equivalent of a key-value store.
+**AttributeS** is a standalone subsystem within **CGRateS** and it is the equivalent of a key-value store. It is accessed via [CGRateS RPC APIs](Home#remote-management) mechanisms.
 
 As most of the other subsystems, it is performance oriented, stored inside _DataDB_ but cached inside the _cgr-engine_ process. 
 Caching can be done dynamically/on-demand or at start-time/precached and it is configurable within "cache" section in the .json configuration file.

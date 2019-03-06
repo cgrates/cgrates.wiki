@@ -13,7 +13,10 @@ Is a process of receiving an event as input and *deriving* that into multiples (
 # Processing logic
 
 For the received *Event* we will retrieve the list of matching *ChargingProfiles' via [FilterS](FilterS). These profiles will be then ordered based on their *Weight* - higher *Weight* will have more priority. If no profile will match due to *Filter* or *ActivationInterval*, *NOT_FOUND* will be returned back to the RPC client.
-Each *ChargingProfile* matching the *Event*  will produce a standalone event based on configured *RunID*. These events will each have a special field added (or overwritten), the *RunID*, which is taken from the applied *ChargingProfile*. If _AttributeIDs_ are different than *\*none*, the newly created *Event* will be sent to [AttributeS](AttributeS) and fields replacement will be performed based on the logic there. If the _AttributeIDs_ is populated, these profile IDs will be selected directly for faster processing, otherwise (if empty) the *AttributeProfiles* will be selected using [FilterS](FilterS).
+
+Each *ChargingProfile* matching the *Event*  will produce a standalone event based on configured *RunID*. These events will each have a special field added (or overwritten), the *RunID*, which is taken from the applied *ChargingProfile*. 
+
+If _AttributeIDs_ are different than *\*none*, the newly created *Event* will be sent to [AttributeS](AttributeS) and fields replacement will be performed based on the logic there. If the _AttributeIDs_ is populated, these profile IDs will be selected directly for faster processing, otherwise (if empty) the *AttributeProfiles* will be selected using [FilterS](FilterS).
 
 
 # Parameters

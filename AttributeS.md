@@ -27,10 +27,9 @@ If there are multiple profiles (configurations) matching, the one with highest _
 
 ## Attribute
 
+* FilterIDs: list of _FilterProfiles_ which should match in order to consider the _Attribute_ matching the event.
 * _FieldName_: identifying the targeted field name within the processed event
-* _Initial_: filter for initial value of the _FieldName_. It can be _*any_ for match-all or specific value. In case of multiple values are meant to be filtered, one should create multiple _Attributes_.
 * _Substitute_: the replacement value for _FieldName_. It can be a list of [RSRParsers](RSRParser) capturing even from multiple sources in the same event.
-* _Append_: controls if the _FieldName_ needs to be present in the event before processing in order to be altered .
 
 # Use cases
 

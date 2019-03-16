@@ -27,7 +27,7 @@ If there are multiple profiles (configurations) matching, the one with highest _
 
 ## Attribute
 
-* FilterIDs: list of _FilterProfiles_ which should match in order to consider the _Attribute_ matching the event.
+* _FilterIDs_: list of _FilterProfiles_ which should match in order to consider the _Attribute_ matching the event.
 * _FieldName_: identifying the targeted field name within the processed event
 * _Substitute_: the replacement value for _FieldName_. It can be a list of [RSRParsers](RSRParser) capturing even from multiple sources in the same event.
 

@@ -29,6 +29,13 @@ If there are multiple profiles (configurations) matching, the one with highest _
 
 * _FilterIDs_: list of _FilterProfiles_ which should match in order to consider the _Attribute_ matching the event.
 * _FieldName_: identifying the targeted field name within the processed event
+* _Type_: represents the type of substitution which will be performed on the Event. The following *Types* are available:
+  * _*constant_: the *Substitute* is a constant value, it will just set the *FieldName* to this value as it is.
+  * _*variable_: the *Substitute* is a *RSRParser* which will be able to capture the value out of one or more fields in the event (also combined with other constants) and write it to *FieldName*.
+  * _*composed_: same as _*variable_ but instead of overwriting *FieldName*, it will append to it.
+  * _*usage_difference_: will attempt the Duration difference between two field names defined in the *Substitute*. If the number of fields in the *Substitute* are different than 2, it will error.
+  * _*sum_: will sum the values in the *Substitute*.
+  * _*value_exponent_: will compute the exponent of the first field in the *Substitute*. 
 * _Substitute_: the replacement value for _FieldName_. It can be a list of [RSRParsers](RSRParser) capturing even from multiple sources in the same event.
 
 # Use cases

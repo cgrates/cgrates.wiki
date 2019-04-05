@@ -36,7 +36,7 @@ If there are multiple profiles (configurations) matching, the one with highest _
   * _*usage_difference_: will attempt the Duration difference between two field names defined in the *Substitute*. If the number of fields in the *Substitute* are different than 2, it will error.
   * _*sum_: will sum the values in the *Substitute*.
   * _*value_exponent_: will compute the exponent of the first field in the *Substitute*. 
-* _Substitute_: the replacement value for _FieldName_. It can be a list of [RSRParsers](RSRParser) capturing even from multiple sources in the same event.
+* _Value_: the value set for _FieldName_. It can be a list of [RSRParsers](RSRParser) capturing even from multiple sources in the same event. If the _Value_ is _*none_ the field with _FieldName_ will be removed from *Event*
 
 # Use cases
 

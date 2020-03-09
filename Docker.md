@@ -19,3 +19,23 @@ docker run --rm -itv ../../conf/samples/docker/:/etc/cgrates/:ro --name cgr-migr
 ```
 
 ## 2.Using docker-compose
+All example of docker-compose can be found [here](https://github.com/Trial97/cgrates/tree/master/data/docker/scratch).
+The example can be run using the following commands:
+ - cgr-engine:
+```
+docker-compose -f cgr-engine.yaml up
+```
+
+For the first time after starting the cgr-engine it is needed to run the `cgr-migrator` with `-exec=*set_versions` using:
+ - cgr-migrator
+```
+docker-compose -f cgr-migrator.yaml up
+```
+ - cgr-console
+```
+docker-compose -f cgr-console.yaml run --rm cgr-console
+```
+ - cgr-loader
+```
+docker-compose -f cgr-loader.yaml up
+```
